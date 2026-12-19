@@ -1,0 +1,6 @@
+@import './tokens.css';
+@import './main.css';
+
+:root {
+  --mf-font-sans: "Inter", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+}
